@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Guess Challenge</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>🎭 Emoji Guess Challenge</h1>
+        <p>Tebak nama daerah apa yang diwakili oleh emoji-emoji ini!</p>
+    </header>
+
+    <main>
+        <section class="quiz-container">
+            <div class="emoji-display" id="emojiDisplay">🤔</div>
+            <form id="answerForm">
+                <input type="text" id="userAnswer" placeholder="Tulis jawabanmu di sini..." autocomplete="off"
+                    required />
+                <button type="submit" class="btn-submit">Cek Jawaban</button>
+            </form>
+            <div class="feedback" id="feedback"></div>
+            <div class="score">Skor: <span id="score">0</span>/5</div>
+            <button id="nextBtn" class="btn-next" style="display: none;">Soal Berikutnya</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 • Tugas Praktikum Pemrograman Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
